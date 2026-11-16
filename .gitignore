@@ -1,4 +1,6 @@
 program
+record.txt
+corrupted.txt
 *.exe
 
 
