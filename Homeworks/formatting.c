@@ -1,6 +1,6 @@
 /*
-* Your Name
-* CSE 1320 – Section ????
+* Marshall Jamison
+* CSE 1320 – Section 305
 * Fall 2026
 * Homework: Formatting
 */
@@ -18,6 +18,7 @@ int main()
     /* Input from user */
     printf("\nORDER FORM FOR OFFICE FURNITURE FOR UTA LABS\n");
     printf("\nEach chair costs $25 and each desk costs $40\n\n");
+    printf("\nMaximum of 99 chairs and 99 desks allowed\n\n");
 
     printf("Enter the number of chairs and desks required for CS lab: ");
     scanf("%d %d", &cschair, &csdesk);
@@ -31,22 +32,22 @@ int main()
     sbecost = 25.0 * sbechair + 40.0 * sbedesk;
 
     /* Printing out the table */
-    printf("\n\nLab Chairs Chair cost Desks Desk cost Total for lab\n");
+    printf("\n\n  Lab Chairs Chair cost Desks Desk cost Total for lab\n");
     printf("----- ------ ---------- ----- --------- -------------\n");
 
     /* CHECK */
-    printf("CS %d $%9.2f %5d $%8.2f $%12.2f\n", cschair, 25.0*cschair,
+    printf("CS    %4d   $%9.2f %4d  $%8.2f $%12.2f\n", cschair, 25.0*cschair,
     csdesk, 40.0*csdesk, cscost);
 
     /* CHECK */
-    printf("SBE %6d $%9.2f %5d $%8.2f $%f\n", sbechair, 25.0*sbechair, sbedesk,
+    printf("SBE   %4d   $%9.2f %4d  $%8.2f $%12.2f\n", sbechair, 25.0*sbechair, sbedesk,
     40.0*sbedesk, sbecost);
 
     for (i = 0; i < 58; i++) printf("-");
 
     printf("\n");
     
-    printf("Total %6d $%9.2f %5d $%8.2f $%12.2f\n", cschair+sbechair, chcost,
+    printf("Total %4d   $%9.2f %4d  $%8.2f $%12.2f\n", cschair+sbechair, chcost,
     csdesk+sbedesk, decost, chcost+decost);
     for (i = 0; i < 58; i++) printf("-");
     printf("\n");
